@@ -1,5 +1,8 @@
 package org.scientificworld.exvent.platform.services;
 
+import net.minecraft.server.level.ServerPlayer;
+import org.scientificworld.exvent.Location;
+
 public interface IPlatformHelper {
 
     /**
@@ -24,13 +27,5 @@ public interface IPlatformHelper {
      */
     boolean isDevelopmentEnvironment();
 
-    /**
-     * Gets the name of the environment type as a string.
-     *
-     * @return The name of the environment type.
-     */
-    default String getEnvironmentName() {
-
-        return isDevelopmentEnvironment() ? "development" : "production";
-    }
+    void firePlayerMove(ServerPlayer player, Location from, Location to);
 }

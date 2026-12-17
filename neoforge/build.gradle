@@ -27,8 +27,10 @@ neoForge {
         }
     }
     mods {
+        addModdingDependenciesTo sourceSets.test
         "${mod_id}" {
             sourceSet sourceSets.main
+            sourceSet sourceSets.test
         }
     }
 }

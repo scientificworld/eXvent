@@ -16,7 +16,7 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "org.scientificworld.exvent.ExampleMod"
+            "org.scientificworld.exvent.ModMain"
         ]
     },
     "mixins": [
@@ -33,4 +33,3 @@
         "another-mod": "*"
     }
 }
-  
